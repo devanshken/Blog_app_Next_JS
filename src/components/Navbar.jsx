@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import React from 'react'
+import HelloGit from './HelloGit';
 
 const Navbar = () => {
   return (
@@ -9,6 +10,7 @@ const Navbar = () => {
             <Link href='/'>Home</Link><span>|{' '}</span>
             <Link href='/blog'>Blog</Link>
         </div>
+        <HelloGit/>
     </div>
   )
 }
